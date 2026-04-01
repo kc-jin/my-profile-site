@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>진경찬 - Data Scientist</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-inter">
+    <!-- Navigation Bar -->
+    <nav class="fixed w-full top-0 bg-[#111111] shadow-md z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-end items-center h-16">
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="nav-link text-[#FAF6EF] hover:text-[#00D8CF] transition">소개</a>
+                    <a href="#skills" class="nav-link text-[#FAF6EF] hover:text-[#00D8CF] transition">기술</a>
+                    <a href="#projects" class="nav-link text-[#FAF6EF] hover:text-[#00D8CF] transition">프로젝트</a>
+                    <a href="#contact" class="nav-link text-[#FAF6EF] hover:text-[#00D8CF] transition">연락처</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-toggle" class="md:hidden inline-flex items-center justify-center p-2">
+                    <svg class="w-6 h-6 text-[#FAF6EF]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden pb-4">
+                <a href="#about" class="nav-link block px-2 py-2 text-[#FAF6EF] hover:text-[#00D8CF]">소개</a>
+                <a href="#skills" class="nav-link block px-2 py-2 text-[#FAF6EF] hover:text-[#00D8CF]">기술</a>
+                <a href="#projects" class="nav-link block px-2 py-2 text-[#FAF6EF] hover:text-[#00D8CF]">프로젝트</a>
+                <a href="#contact" class="nav-link block px-2 py-2 text-[#FAF6EF] hover:text-[#00D8CF]">연락처</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen bg-[#111111] flex items-center justify-center pt-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+            <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
+                <!-- Large Heading -->
+                <div class="flex-1">
+                    <h1 class="font-black text-[clamp(4rem,12vw,9rem)] text-[#FAF6EF] leading-none mb-12" style="font-family: 'Barlow Condensed', sans-serif; font-weight: 900;">
+                        DATA<br>SCIENTIST
+                    </h1>
+                </div>
+
+                <!-- Content -->
+                <div class="flex-1 lg:pl-8">
+                    <div class="mb-8">
+                        <p class="text-xl text-[#FAF6EF] leading-relaxed mb-6">
+                            안녕하세요! 저는 진경찬, 4년 차 데이터 사이언티스트입니다.
+                        </p>
+                        <p class="text-lg text-[#FAF6EF]/80 leading-relaxed">
+                            데이터 분석과 머신러닝을 통해 비즈니스 문제를 해결하고, 공간 데이터 분석부터 예측 모델링까지 다양한 프로젝트를 수행해왔습니다.
+                        </p>
+                    </div>
+                    <a href="#contact" class="inline-flex items-center text-xl font-semibold text-[#FAF6EF] hover:text-[#00D8CF] transition">
+                        GET IN TOUCH <span class="ml-2">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section (Stickers) -->
+    <section id="skills" class="py-24 grid-bg">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-wrap justify-center gap-8 items-center">
+                <!-- Sticker 1 -->
+                <div class="sticker" style="border-color: #00D8CF; transform: rotate(-5deg);">
+                    <span class="text-xl font-black text-black" style="font-family: 'Barlow Condensed', sans-serif;">DATA<br>ANALYSIS</span>
+                </div>
+
+                <!-- Sticker 2 -->
+                <div class="sticker" style="border-color: #FF2D6B; transform: rotate(3deg);">
+                    <span class="text-lg font-black text-black" style="font-family: 'Barlow Condensed', sans-serif;">MACHINE<br>LEARNING</span>
+                </div>
+
+                <!-- Sticker 3 -->
+                <div class="sticker" style="border-color: #FF7519; transform: rotate(-8deg);">
+                    <span class="text-xl font-black text-black" style="font-family: 'Barlow Condensed', sans-serif;">GIS &<br>SPATIAL</span>
+                </div>
+
+                <!-- Sticker 4 -->
+                <div class="sticker" style="border-color: #FFB300; transform: rotate(6deg);">
+                    <span class="text-2xl font-black text-black" style="font-family: 'Barlow Condensed', sans-serif;">PYTHON</span>
+                </div>
+
+                <!-- Sticker 5 (Circular) -->
+                <div class="sticker-circle">
+                    <span class="text-sm font-black text-black text-center" style="font-family: 'Barlow Condensed', sans-serif;">DATA<br>VIZ</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-[#111111]">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-[#FAF6EF] mb-12 text-center">소개</h2>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <p class="text-lg text-[#FAF6EF] leading-relaxed">
+                        안녕하세요! 저는 데이터를 통해 인사이트를 찾고 비즈니스 가치를 창출하는 데이터 사이언티스트입니다.
+                    </p>
+                    <p class="text-lg text-[#FAF6EF] leading-relaxed">
+                        Python과 GIS를 활용하여 공간 데이터 분석, 머신러닝 모델링, 데이터 시각화 등 다양한 프로젝트를 수행해왔습니다.
+                    </p>
+                    <p class="text-lg text-[#FAF6EF] leading-relaxed">
+                        새로운 기술을 학습하고 복잡한 문제를 해결하는 것에 열정을 가지고 있습니다.
+                    </p>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="p-6 border-l-4 border-[#00D8CF] bg-[#1A1A1A]">
+                        <h3 class="font-semibold text-[#FAF6EF] text-lg mb-2">데이터 분석</h3>
+                        <p class="text-[#FAF6EF]/70">통계 분석 및 데이터 시각화</p>
+                    </div>
+                    <div class="p-6 border-l-4 border-[#FF2D6B] bg-[#1A1A1A]">
+                        <h3 class="font-semibold text-[#FAF6EF] text-lg mb-2">머신러닝</h3>
+                        <p class="text-[#FAF6EF]/70">예측 모델 개발 및 최적화</p>
+                    </div>
+                    <div class="p-6 border-l-4 border-[#FF7519] bg-[#1A1A1A]">
+                        <h3 class="font-semibold text-[#FAF6EF] text-lg mb-2">공간 분석</h3>
+                        <p class="text-[#FAF6EF]/70">GIS 및 지리공간 데이터 처리</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-[#FAF6EF]">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold text-gray-900 mb-12 text-center">프로젝트</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="card-offset-shadow bg-[#1A1A1A] rounded-lg overflow-hidden">
+                    <div class="h-2 bg-[#00D8CF]"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-[#FAF6EF] mb-2">매출 예측 모델</h3>
+                        <p class="text-[#FAF6EF]/70 mb-4">
+                            시계열 데이터를 활용한 매출 예측 머신러닝 모델 개발
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-[#00D8CF] text-black text-xs rounded font-semibold">Python</span>
+                            <span class="px-2 py-1 bg-[#00D8CF] text-black text-xs rounded font-semibold">LSTM</span>
+                        </div>
+                        <a href="#" class="text-[#00D8CF] font-semibold hover:text-[#FAF6EF]">자세히 보기 →</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card-offset-shadow bg-[#1A1A1A] rounded-lg overflow-hidden">
+                    <div class="h-2 bg-[#FF7519]"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-[#FAF6EF] mb-2">공간 데이터 분석</h3>
+                        <p class="text-[#FAF6EF]/70 mb-4">
+                            GIS를 활용한 도시 인프라 최적화 분석
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-[#FF7519] text-black text-xs rounded font-semibold">GIS</span>
+                            <span class="px-2 py-1 bg-[#FF7519] text-black text-xs rounded font-semibold">GeoPandas</span>
+                        </div>
+                        <a href="#" class="text-[#FF7519] font-semibold hover:text-[#FAF6EF]">자세히 보기 →</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="card-offset-shadow bg-[#1A1A1A] rounded-lg overflow-hidden">
+                    <div class="h-2 bg-[#FF2D6B]"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-[#FAF6EF] mb-2">고객 분류 분석</h3>
+                        <p class="text-[#FAF6EF]/70 mb-4">
+                            클러스터링 기법을 활용한 고객 세분화 및 마케팅 전략 수립
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-[#FF2D6B] text-white text-xs rounded font-semibold">ML</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B] text-white text-xs rounded font-semibold">K-means</span>
+                        </div>
+                        <a href="#" class="text-[#FF2D6B] font-semibold hover:text-[#FAF6EF]">자세히 보기 →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-32 bg-[#111111]">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-black text-[clamp(2.5rem,8vw,5rem)] text-[#FAF6EF] mb-12" style="font-family: 'Barlow Condensed', sans-serif;">
+                CONTACT
+            </h2>
+            <p class="text-lg text-[#FAF6EF]/70 mb-16 max-w-2xl mx-auto">
+                프로젝트 제안, 협업 기회, 질문이 있으시면 언제든 연락주세요!
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-6 justify-center items-center mb-16">
+                <a href="mailto:jinkc373@gmail.com" class="inline-flex items-center px-12 py-4 bg-[#FAF6EF] text-[#111111] rounded-lg font-semibold hover:bg-[#00D8CF] transition shadow-lg">
+                    jinkc373@gmail.com
+                </a>
+            </div>
+
+            <div class="text-[#FAF6EF]/60 border-t border-[#FAF6EF]/20 pt-12">
+                <div class="flex justify-center gap-8">
+                    <a href="#" class="hover:text-[#00D8CF] transition">GitHub</a>
+                    <a href="#" class="hover:text-[#00D8CF] transition">LinkedIn</a>
+                    <a href="#" class="hover:text-[#00D8CF] transition">Blog</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0A0A0A] text-[#FAF6EF]/40 py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>&copy; 2026 진경찬. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+* {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Barlow Condensed font for headings */
+h1, h2, .font-\[\'Barlow_Condensed\'\] {
+    font-family: 'Barlow Condensed', sans-serif;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease-out forwards;
+}
+
+.animate-fade-in:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.animate-fade-in:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.animate-fade-in:nth-child(4) {
+    animation-delay: 0.6s;
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navigation active state */
+.nav-link {
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link.active {
+    color: #00D8CF;
+    font-weight: 600;
+}
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background-color: #00D8CF;
+}
+
+/* Grid background for skills section */
+.grid-bg {
+    background-color: #FAF6EF;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 0, 0, 0.07) 1px, transparent 1px);
+    background-size: 40px 40px;
+}
+
+/* Sticker/badge style */
+.sticker {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    border-width: 3px;
+    border-style: solid;
+    padding: 1.5rem 1.5rem;
+    border-radius: 12px;
+    background-color: white;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    flex-direction: column;
+    text-align: center;
+    line-height: 1.2;
+}
+
+.sticker:hover {
+    transform: scale(1.05);
+}
+
+/* Circular sticker */
+.sticker-circle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    border-width: 3px;
+    border-style: solid;
+    border-color: #96E620;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background-color: white;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.sticker-circle:hover {
+    transform: scale(1.05);
+}
+
+/* Offset shadow cards */
+.card-offset-shadow {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-offset-shadow:hover {
+    transform: translate(-6px, -6px);
+    box-shadow: 8px 8px 0 #00D8CF;
+}
+
+/* Hover effects */
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 81, 186, 0.2);
+}
+
+/* Section animations */
+.section-animate {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.6s ease-out;
+}
+
+.section-animate.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .text-5xl {
+        font-size: 2.25rem;
+    }
+
+    .text-4xl {
+        font-size: 1.875rem;
+    }
+
+    section {
+        padding: 3rem 1rem;
+    }
+
+    .sticker {
+        padding: 1rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .sticker-circle {
+        width: 120px;
+        height: 120px;
+    }
+
+    .card-offset-shadow:hover {
+        transform: translate(-3px, -3px);
+        box-shadow: 4px 4px 0 #00D8CF;
+    }
+}
+
+/* Skills cards */
+.skill-card {
+    transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 216, 207, 0.15);
+}
+
+/* Project cards with better spacing */
+.project-card {
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 32px rgba(0, 81, 186, 0.2);
+}
+
+/* Gradient text */
+.text-gradient {
+    background: linear-gradient(135deg, #0051BA, #4DA6FF);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Button animations */
+button, a[class*="bg-blue"], a[class*="border-blue"] {
+    transition: all 0.3s ease;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00D8CF;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #00A39D;
+}
+
+/* Hero section large text */
+h1 {
+    letter-spacing: -0.02em;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+}
+
+/* Large headings */
+.barlow-heading {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+}
+
+/* Color palette variables */
+:root {
+    --dark-bg: #111111;
+    --cream-bg: #FAF6EF;
+    --cyan-accent: #00D8CF;
+    --hotpink-accent: #FF2D6B;
+    --orange-accent: #FF7519;
+    --yellow-accent: #FFB300;
+    --lime-accent: #96E620;
+}

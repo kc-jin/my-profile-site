@@ -33,3 +33,10 @@ yarn-debug.log*
 # 기타
 .cache
 .parcel-cache
+
+# Claude Code 설정
+.claude/
+
+# 사용하지 않는 PPTX 추출 이미지
+images/포트폴리오_진경찬3_웹페이지_image*.png
+images/포트폴리오(상세)_진경찬3_웹페이지_image*.png

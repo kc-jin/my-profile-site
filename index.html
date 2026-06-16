@@ -50,18 +50,22 @@
     <section id="hero" class="min-h-screen bg-[#111111] flex items-center justify-center pt-20">
         <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
             <div class="flex flex-col lg:flex-row items-center justify-between gap-12">
-                <!-- Large Heading -->
-                <div class="flex-1">
-                    <h1 class="font-black text-[clamp(4rem,12vw,9rem)] text-[#FAF6EF] leading-none mb-12" style="font-family: 'Barlow Condensed', sans-serif; font-weight: 900;">
+                <!-- Left: 큰 타이틀 + 우상단에 사진 오버레이 -->
+                <div class="flex-1 relative">
+                    <h1 class="font-black text-[clamp(4rem,12vw,9rem)] text-[#FAF6EF] mb-12" style="font-family: 'Barlow Condensed', sans-serif; font-weight: 900; line-height: 1.25;">
                         DATA<br>SCIENTIST
                     </h1>
+                    <!-- 우측 사진: DATA 아래 SCIENTIST 위 사이에 배치 -->
+                    <div class="absolute right-0 w-[clamp(9rem,19vw,13rem)] aspect-square rounded-xl overflow-hidden border-[3px] border-white shadow-[0_4px_20px_rgba(255,255,255,0.15)]" style="top: 0%;">
+                        <img src="images/profile.png" alt="진경찬 프로필 사진" class="w-full h-full object-cover object-top">
+                    </div>
                 </div>
 
-                <!-- Content -->
+                <!-- Right: 소개 텍스트 -->
                 <div class="flex-1 lg:pl-8">
                     <div class="mb-8">
                         <p class="text-xl text-[#FAF6EF] leading-relaxed mb-6">
-                            안녕하세요! 저는 진경찬, 4년 차 데이터 사이언티스트입니다.
+                            안녕하세요!<br>4년차 데이터 사이언티스트 진경찬입니다!:)
                         </p>
                         <p class="text-lg text-[#FAF6EF]/80 leading-relaxed">
                             데이터 분석과 머신러닝을 통해 비즈니스 문제를 해결하고, 공간 데이터 분석부터 예측 모델링까지 다양한 프로젝트를 수행해왔습니다.
@@ -96,12 +100,12 @@
 
                 <!-- Sticker 4 -->
                 <div class="sticker" style="border-color: #FFB300; transform: rotate(6deg);">
-                    <span class="text-2xl font-black text-black" style="font-family: 'Barlow Condensed', sans-serif;">PYTHON</span>
+                    <span class="text-xl font-black text-black" style="font-family: 'Barlow Condensed', sans-serif;">DATA VIZ</span>
                 </div>
 
                 <!-- Sticker 5 (Circular) -->
                 <div class="sticker-circle">
-                    <span class="text-sm font-black text-black text-center" style="font-family: 'Barlow Condensed', sans-serif;">DATA<br>VIZ</span>
+                    <span class="text-xl font-black text-black text-center" style="font-family: 'Barlow Condensed', sans-serif;">AI<br>Claude Code</span>
                 </div>
             </div>
         </div>
@@ -115,10 +119,11 @@
             <div class="grid md:grid-cols-2 gap-12 items-center">
                 <div class="space-y-6">
                     <p class="text-lg text-[#FAF6EF] leading-relaxed">
-                        안녕하세요! 저는 데이터를 통해 인사이트를 찾고 비즈니스 가치를 창출하는 데이터 사이언티스트입니다.
+                        안녕하세요! 저는 데이터를 통해 인사이트를 찾고<br>현실의 가치를 창출하는 데이터 사이언티스트입니다.
                     </p>
                     <p class="text-lg text-[#FAF6EF] leading-relaxed">
-                        Python과 GIS를 활용하여 공간 데이터 분석, 머신러닝 모델링, 데이터 시각화 등 다양한 프로젝트를 수행해왔습니다.
+                        민간·공공 프로젝트를 중심으로 머신러닝·통계 분석과 함께 이종 데이터 융합 경험을 보유하고 있으며,<br><br>
+                        공간 계층적 군집 분석, 네트워크 분석, 지표 설계 등 모델링과 Python, SQL 기반의 대용량 연산, 메모리 최적화, 공간 데이터 분석에 강점을 갖고 있습니다.
                     </p>
                     <p class="text-lg text-[#FAF6EF] leading-relaxed">
                         새로운 기술을 학습하고 복잡한 문제를 해결하는 것에 열정을 가지고 있습니다.
@@ -132,11 +137,11 @@
                     </div>
                     <div class="p-6 border-l-4 border-[#FF2D6B] bg-[#1A1A1A]">
                         <h3 class="font-semibold text-[#FAF6EF] text-lg mb-2">머신러닝</h3>
-                        <p class="text-[#FAF6EF]/70">예측 모델 개발 및 최적화</p>
+                        <p class="text-[#FAF6EF]/70">군집 알고리즘 모델 개발 및 최적화</p>
                     </div>
                     <div class="p-6 border-l-4 border-[#FF7519] bg-[#1A1A1A]">
                         <h3 class="font-semibold text-[#FAF6EF] text-lg mb-2">공간 분석</h3>
-                        <p class="text-[#FAF6EF]/70">GIS 및 지리공간 데이터 처리</p>
+                        <p class="text-[#FAF6EF]/70">GIS 및 공간 데이터 처리</p>
                     </div>
                 </div>
             </div>
@@ -149,56 +154,367 @@
             <h2 class="text-4xl font-bold text-gray-900 mb-12 text-center">프로젝트</h2>
 
             <div class="grid md:grid-cols-3 gap-8">
-                <!-- Project 1 -->
-                <div class="card-offset-shadow bg-[#1A1A1A] rounded-lg overflow-hidden">
+                <!-- Project 1: KB 국민카드 -->
+                <div class="card-offset-shadow bg-[#1A1A1A] rounded-lg overflow-hidden cursor-pointer" onclick="openModal('modal-kb')">
                     <div class="h-2 bg-[#00D8CF]"></div>
+                    <div class="bg-white grid grid-cols-2 gap-1 p-1">
+                        <img src="images/kb_20s.jpeg" alt="KB 종로구 20대 상권 분석 결과" class="w-full h-40 object-contain">
+                        <img src="images/kb_30s.jpeg" alt="KB 종로구 30대 상권 분석 결과" class="w-full h-40 object-contain">
+                    </div>
                     <div class="p-6">
-                        <h3 class="text-xl font-bold text-[#FAF6EF] mb-2">매출 예측 모델</h3>
-                        <p class="text-[#FAF6EF]/70 mb-4">
-                            시계열 데이터를 활용한 매출 예측 머신러닝 모델 개발
+                        <div class="text-xs text-[#00D8CF] font-semibold mb-2">2024.02 – 2024.07</div>
+                        <h3 class="text-xl font-bold text-[#FAF6EF] mb-3">KB 국민카드<br>상권서비스 구축</h3>
+                        <p class="text-[#FAF6EF]/70 mb-4 text-sm leading-relaxed">
+                            공간 계층적 군집 알고리즘으로 전국 단위 상권 영역을 생성하고 연산 효율을 2일에서 6시간으로 단축
                         </p>
+                        <ul class="text-[#FAF6EF]/60 text-xs mb-4 space-y-1">
+                            <li>✓ 34,117개 상권 영역 생성</li>
+                            <li>✓ 가맹점 82% 커버리지 달성</li>
+                            <li>✓ 연산 2일 → 6시간 단축</li>
+                        </ul>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="px-2 py-1 bg-[#00D8CF] text-black text-xs rounded font-semibold">Python</span>
-                            <span class="px-2 py-1 bg-[#00D8CF] text-black text-xs rounded font-semibold">LSTM</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/20 text-[#00D8CF] text-xs rounded font-semibold">PySAL</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/20 text-[#00D8CF] text-xs rounded font-semibold">GeoPandas</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/20 text-[#00D8CF] text-xs rounded font-semibold">QGIS</span>
                         </div>
-                        <a href="#" class="text-[#00D8CF] font-semibold hover:text-[#FAF6EF]">자세히 보기 →</a>
+                        <span class="text-[#00D8CF] font-semibold text-sm">자세히 보기 →</span>
                     </div>
                 </div>
 
-                <!-- Project 2 -->
-                <div class="card-offset-shadow bg-[#1A1A1A] rounded-lg overflow-hidden">
-                    <div class="h-2 bg-[#FF7519]"></div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-[#FAF6EF] mb-2">공간 데이터 분석</h3>
-                        <p class="text-[#FAF6EF]/70 mb-4">
-                            GIS를 활용한 도시 인프라 최적화 분석
-                        </p>
-                        <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-2 py-1 bg-[#FF7519] text-black text-xs rounded font-semibold">GIS</span>
-                            <span class="px-2 py-1 bg-[#FF7519] text-black text-xs rounded font-semibold">GeoPandas</span>
-                        </div>
-                        <a href="#" class="text-[#FF7519] font-semibold hover:text-[#FAF6EF]">자세히 보기 →</a>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="card-offset-shadow bg-[#1A1A1A] rounded-lg overflow-hidden">
+                <!-- Project 2: 서울시 보행일상권 -->
+                <div class="card-offset-shadow bg-[#1A1A1A] rounded-lg overflow-hidden cursor-pointer" onclick="openModal('modal-seoul')">
                     <div class="h-2 bg-[#FF2D6B]"></div>
+                    <div class="bg-white grid grid-cols-2 gap-1 p-1">
+                        <img src="images/seoul_grid_map.png" alt="서울시 보행일상권 격자 지도" class="w-full h-40 object-contain">
+                        <img src="images/seoul_grid_table.png" alt="격자별 접근성 지표" class="w-full h-40 object-contain bg-white">
+                    </div>
                     <div class="p-6">
-                        <h3 class="text-xl font-bold text-[#FAF6EF] mb-2">고객 분류 분석</h3>
-                        <p class="text-[#FAF6EF]/70 mb-4">
-                            클러스터링 기법을 활용한 고객 세분화 및 마케팅 전략 수립
+                        <div class="text-xs text-[#FF2D6B] font-semibold mb-2">2025.06 – 2026.02</div>
+                        <h3 class="text-xl font-bold text-[#FAF6EF] mb-3">서울시 보행일상권<br>수립지원 모델 개발</h3>
+                        <p class="text-[#FAF6EF]/70 mb-4 text-sm leading-relaxed">
+                            도보 네트워크 분석으로 서울 전역 250m 격자 단위 생활서비스 접근성 지표 구축<br><br>
                         </p>
+                        <ul class="text-[#FAF6EF]/60 text-xs mb-4 space-y-1">
+                            <li>✓ 8,140개 격자 레벨 시설별 접근성 DB 완성</li>
+                            <li>✓ 보행일상권 99% 커버리지 달성</li>
+                            <li>✓ UPIS 도시계획정보체계 탑재</li>
+                        </ul>
                         <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="px-2 py-1 bg-[#FF2D6B] text-white text-xs rounded font-semibold">ML</span>
-                            <span class="px-2 py-1 bg-[#FF2D6B] text-white text-xs rounded font-semibold">K-means</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B] text-black text-xs rounded font-semibold">Python</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/20 text-[#FF2D6B] text-xs rounded font-semibold">NetworkX</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/20 text-[#FF2D6B] text-xs rounded font-semibold">GeoPandas</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/20 text-[#FF2D6B] text-xs rounded font-semibold">QGIS</span>
                         </div>
-                        <a href="#" class="text-[#FF2D6B] font-semibold hover:text-[#FAF6EF]">자세히 보기 →</a>
+                        <span class="text-[#FF2D6B] font-semibold text-sm">자세히 보기 →</span>
+                    </div>
+                </div>
+
+                <!-- Project 3: 충청남도 농업 -->
+                <div class="card-offset-shadow bg-[#1A1A1A] rounded-lg overflow-hidden cursor-pointer" onclick="openModal('modal-chungnam')">
+                    <div class="h-2 bg-[#FF7519]"></div>
+                    <div class="bg-white grid grid-cols-2 gap-1 p-1">
+                        <img src="images/chungnam_ginger_map.png" alt="충남 생강 재배 면적 분석" class="w-full h-40 object-contain">
+                        <img src="images/chungnam_crop_types.png" alt="작목 4유형 분류" class="w-full h-40 object-contain">
+                    </div>
+                    <div class="p-6">
+                        <div class="text-xs text-[#FF7519] font-semibold mb-2">2024.10 – 2025.05</div>
+                        <h3 class="text-xl font-bold text-[#FAF6EF] mb-3">충청남도 농업<br>상세 데이터 구축</h3>
+                        <p class="text-[#FAF6EF]/70 mb-4 text-sm leading-relaxed">
+                            가명결합데이터와 공간 정합성 로직으로 재배 품목·면적 기반의 농업 생산 DB 구축 및 분석
+                        </p>
+                        <ul class="text-[#FAF6EF]/60 text-xs mb-4 space-y-1">
+                            <li>✓ 농업 생산 분석 DB 구축(674,417행)</li>
+                            <li>✓ 가명결합데이터 98% 이상 보존</li>
+                            <li>✓ 충남 데이터 기반 행정 공로 표창</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-2 py-1 bg-[#FF7519] text-black text-xs rounded font-semibold">Python</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/20 text-[#FF7519] text-xs rounded font-semibold">GeoPandas</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/20 text-[#FF7519] text-xs rounded font-semibold">HHI/LQ</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/20 text-[#FF7519] text-xs rounded font-semibold">QGIS</span>
+                        </div>
+                        <span class="text-[#FF7519] font-semibold text-sm">자세히 보기 →</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <!-- Modal: KB 국민카드 -->
+    <div id="modal-kb" class="modal-overlay hidden fixed inset-0 bg-black/80 z-[100] overflow-y-auto flex items-start justify-center pt-16 pb-8">
+        <div class="bg-[#1A1A1A] rounded-xl max-w-3xl w-full mx-4 relative">
+            <div class="h-2 bg-[#00D8CF] rounded-t-xl"></div>
+            <div class="p-8">
+                <button onclick="closeModal('modal-kb')" class="absolute top-6 right-6 text-[#FAF6EF]/60 hover:text-[#FAF6EF] text-2xl font-bold leading-none">×</button>
+                <div class="text-xs text-[#00D8CF] font-semibold mb-2">2024.02 – 2024.07 · 3명 참여</div>
+                <h2 class="text-2xl font-bold text-[#FAF6EF] mb-2 pr-8">KB 국민카드 상권서비스 구축 프로젝트</h2>
+                <p class="text-[#FAF6EF]/50 text-sm mb-8">가맹점 프로파일 고도화를 위한 상권 형성 알고리즘 및 최적화된 데이터 처리 로직 구현</p>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-[#00D8CF] font-semibold text-xs uppercase tracking-wider mb-3">프로젝트 목표</h3>
+                        <ul class="text-[#FAF6EF]/80 text-sm space-y-1 pl-4 list-disc">
+                            <li>공간 인접성이 반영된 상권 형상 생성 (KB 국민카드 가맹점 데이터 약 2억 Row 활용)</li>
+                            <li>세대별(연령별), 주중/주말, 주간/야간 상권 형상 생성</li>
+                            <li>전국 단위 연산 효율성 확보</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-[#00D8CF] font-semibold text-xs uppercase tracking-wider mb-3">담당 역할 및 수행 내용</h3>
+                        <ul class="text-[#FAF6EF]/80 text-sm space-y-2 pl-4 list-disc">
+                            <li><strong class="text-[#FAF6EF]">알고리즘 설계:</strong> Regionalized Spatial Agglomerative Clustering 알고리즘 설계 및 구현</li>
+                            <li><strong class="text-[#FAF6EF]">공간 단위 정의:</strong> 20m 도로로 분절된 BLOCK 공간 생성 및 Rook 공간인접행렬 고려</li>
+                            <li><strong class="text-[#FAF6EF]">피처 엔지니어링:</strong> 매출액, 매출밀도, 이용건수 기준 정규화 및 이상치 제거</li>
+                            <li><strong class="text-[#FAF6EF]">연산 최적화:</strong> 하이퍼파라미터 탐색 및 공간 인덱싱 최적화</li>
+                            <li><strong class="text-[#FAF6EF]">이종 데이터 결합:</strong> 매출건수 × KT 유동인구 CELL, 매출금액 × KCB 소득·소비·대출(집계구) 데이터 조건별 매칭 결합</li>
+                            <li><strong class="text-[#FAF6EF]">결과 해석 지표 정의:</strong> LQ(Location Quotient) 지표로 특화/지배적/특화&amp;지배적 상권 3가지 유형 분류</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-[#00D8CF] font-semibold text-xs uppercase tracking-wider mb-3">분석 프로세스</h3>
+                        <div class="rounded-lg overflow-hidden border border-[#00D8CF]/20 bg-white mb-1">
+                            <img src="images/kb_process.png" alt="KB 상권 분석 프로세스" class="w-full h-auto object-contain">
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-[#00D8CF] font-semibold text-xs uppercase tracking-wider mb-3">활용 기술</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">Python</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">pandas</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">geopandas</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">PySAL</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">scikit-learn</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">shapely</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">matplotlib</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">QGIS</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">SQL</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">Hive/Impala</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">Spatial Agglomerative Clustering</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">MinMax 정규화</span>
+                            <span class="px-2 py-1 bg-[#00D8CF]/10 text-[#00D8CF] text-xs rounded border border-[#00D8CF]/30">Feature Engineering</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-[#00D8CF] font-semibold text-xs uppercase tracking-wider mb-3">분석 결과 이미지</h3>
+                        <div class="grid grid-cols-2 gap-3 mb-5">
+                            <div class="rounded-lg overflow-hidden border border-[#00D8CF]/20 bg-white">
+                                <img src="images/kb_20s.jpeg" alt="종로구 20대 상권 영역 결과" class="w-full h-52 object-contain">
+                                <p class="text-[#FAF6EF]/50 text-xs p-2 bg-[#111111]">종로구 20대 상권 영역</p>
+                            </div>
+                            <div class="rounded-lg overflow-hidden border border-[#00D8CF]/20 bg-white">
+                                <img src="images/kb_30s.jpeg" alt="종로구 30대 상권 영역 결과" class="w-full h-52 object-contain">
+                                <p class="text-[#FAF6EF]/50 text-xs p-2 bg-[#111111]">종로구 30대 상권 영역</p>
+                            </div>
+                        </div>
+                        <p class="text-[#FAF6EF]/40 text-xs mb-5 italic">* 내부 보안상, 최종 보고 시 촬영한 분석 결과 예시</p>
+                        <h3 class="text-[#00D8CF] font-semibold text-xs uppercase tracking-wider mb-3">성과</h3>
+                        <div class="grid grid-cols-2 gap-4 mb-4">
+                            <div class="bg-[#111111] rounded-lg p-4">
+                                <div class="text-2xl font-black text-[#00D8CF]" style="font-family: 'Barlow Condensed', sans-serif;">34,117개</div>
+                                <div class="text-[#FAF6EF]/60 text-xs mt-1">전국 상권 영역 생성</div>
+                            </div>
+                            <div class="bg-[#111111] rounded-lg p-4">
+                                <div class="text-2xl font-black text-[#00D8CF]" style="font-family: 'Barlow Condensed', sans-serif;">82%</div>
+                                <div class="text-[#FAF6EF]/60 text-xs mt-1">KB 가맹점 커버리지</div>
+                            </div>
+                            <div class="bg-[#111111] rounded-lg p-4">
+                                <div class="text-2xl font-black text-[#00D8CF]" style="font-family: 'Barlow Condensed', sans-serif;">2일→6시간</div>
+                                <div class="text-[#FAF6EF]/60 text-xs mt-1">연산 속도 단축</div>
+                            </div>
+                            <div class="bg-[#111111] rounded-lg p-4">
+                                <div class="text-2xl font-black text-[#00D8CF]" style="font-family: 'Barlow Condensed', sans-serif;">99%</div>
+                                <div class="text-[#FAF6EF]/60 text-xs mt-1">소상공인진흥공단 상권 커버리지</div>
+                            </div>
+                        </div>
+                        <ul class="text-[#FAF6EF]/70 text-sm space-y-1 pl-4 list-disc">
+                            <li>경영진(KB 국민카드 부사장) 긍정 평가</li>
+                            <li>현 KB 국민카드 Dataroot에서 분석 서비스 활용 및 판매 중</li>
+                            <li>카드·통신·신용 데이터 정합성 확보 → 데이터 자산화 기반 마련</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: 서울시 보행일상권 -->
+    <div id="modal-seoul" class="modal-overlay hidden fixed inset-0 bg-black/80 z-[100] overflow-y-auto flex items-start justify-center pt-16 pb-8">
+        <div class="bg-[#1A1A1A] rounded-xl max-w-3xl w-full mx-4 relative">
+            <div class="h-2 bg-[#FF2D6B] rounded-t-xl"></div>
+            <div class="p-8">
+                <button onclick="closeModal('modal-seoul')" class="absolute top-6 right-6 text-[#FAF6EF]/60 hover:text-[#FAF6EF] text-2xl font-bold leading-none">×</button>
+                <div class="text-xs text-[#FF2D6B] font-semibold mb-2">2025.06 – 2026.02 · 2명 참여</div>
+                <h2 class="text-2xl font-bold text-[#FAF6EF] mb-2 pr-8">서울시 시정 핵심사업 데이터 분석 컨설팅:<br>보행일상권 수립지원 모델 개발</h2>
+                <p class="text-[#FAF6EF]/50 text-sm mb-8">격자 기반 생활인구와 시설 데이터를 활용한 네트워크 분석 및 접근성 모델링</p>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-[#FF2D6B] font-semibold text-xs uppercase tracking-wider mb-3">프로젝트 목표</h3>
+                        <ul class="text-[#FAF6EF]/80 text-sm space-y-1 pl-4 list-disc">
+                            <li>250m 격자 단위 생활서비스 접근성 지표 구축 (생활인구, 90여 종 시설 공공데이터 활용)</li>
+                            <li>수요(생활인구) × 공급(시설 접근성) 기반 균형/취약 구역 식별</li>
+                            <li>2040 서울도시기본계획 '보행일상권' 조성계획 기준 수립</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-[#FF2D6B] font-semibold text-xs uppercase tracking-wider mb-3">담당 역할 및 수행 내용</h3>
+                        <ul class="text-[#FAF6EF]/80 text-sm space-y-2 pl-4 list-disc">
+                            <li><strong class="text-[#FAF6EF]">도보 네트워크 분석:</strong> Multi-Source Dijkstra + Euclidean fallback으로 시설별 최단 도달시간 계산</li>
+                            <li><strong class="text-[#FAF6EF]">격자 매핑:</strong> 격자별 시설 도달 유무/최소시간/시설 수 + 연령대별 생활인구 결합 지표 생성</li>
+                            <li><strong class="text-[#FAF6EF]">데이터 정제:</strong> 결측/이상치 처리, 좌표계 통일, 하천 면적 50%↑ 격자 제외</li>
+                            <li><strong class="text-[#FAF6EF]">지오코딩:</strong> 233,049개 시설 주소 지오코딩 및 위치 정합성 확보(주소 중복/오탈자 전처리)</li>
+                            <li><strong class="text-[#FAF6EF]">격자 4종 타입 분류:</strong> ①고수요·충분공급, ②고수요·공급결핍, ③저수요·과잉공급, ④저수요·서비스취약</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-[#FF2D6B] font-semibold text-xs uppercase tracking-wider mb-3">분석 프로세스</h3>
+                        <div class="rounded-lg overflow-hidden border border-[#FF2D6B]/20 bg-white mb-1">
+                            <img src="images/seoul_process.png" alt="서울시 보행일상권 분석 프로세스" class="w-full h-auto object-contain">
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-[#FF2D6B] font-semibold text-xs uppercase tracking-wider mb-3">활용 기술</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-[#FF2D6B]/10 text-[#FF2D6B] text-xs rounded border border-[#FF2D6B]/30">Python</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/10 text-[#FF2D6B] text-xs rounded border border-[#FF2D6B]/30">pandas</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/10 text-[#FF2D6B] text-xs rounded border border-[#FF2D6B]/30">geopandas</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/10 text-[#FF2D6B] text-xs rounded border border-[#FF2D6B]/30">networkx</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/10 text-[#FF2D6B] text-xs rounded border border-[#FF2D6B]/30">shapely</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/10 text-[#FF2D6B] text-xs rounded border border-[#FF2D6B]/30">matplotlib</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/10 text-[#FF2D6B] text-xs rounded border border-[#FF2D6B]/30">QGIS</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/10 text-[#FF2D6B] text-xs rounded border border-[#FF2D6B]/30">Dijkstra 알고리즘</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/10 text-[#FF2D6B] text-xs rounded border border-[#FF2D6B]/30">지오코딩</span>
+                            <span class="px-2 py-1 bg-[#FF2D6B]/10 text-[#FF2D6B] text-xs rounded border border-[#FF2D6B]/30">공간조인/오버레이</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-[#FF2D6B] font-semibold text-xs uppercase tracking-wider mb-3">분석 결과 이미지</h3>
+                        <div class="grid grid-cols-2 gap-3 mb-5">
+                            <div class="rounded-lg overflow-hidden border border-[#FF2D6B]/20 bg-white">
+                                <img src="images/seoul_grid_map.png" alt="서울시 보행일상권 격자 지도" class="w-full h-52 object-contain">
+                                <p class="text-[#FAF6EF]/50 text-xs p-2 bg-[#111111]">서울 전역 보행일상권 격자 지도</p>
+                            </div>
+                            <div class="rounded-lg overflow-hidden border border-[#FF2D6B]/20 bg-white">
+                                <img src="images/seoul_grid_table.png" alt="격자별 접근성 지표 및 인구 현황" class="w-full h-52 object-contain">
+                                <p class="text-[#FAF6EF]/50 text-xs p-2 bg-[#111111]">격자별 접근성 지표 및 인구 현황</p>
+                            </div>
+                        </div>
+                        <h3 class="text-[#FF2D6B] font-semibold text-xs uppercase tracking-wider mb-3">성과</h3>
+                        <div class="grid grid-cols-2 gap-4 mb-4">
+                            <div class="bg-[#111111] rounded-lg p-4">
+                                <div class="text-2xl font-black text-[#FF2D6B]" style="font-family: 'Barlow Condensed', sans-serif;">8,140</div>
+                                <div class="text-[#FAF6EF]/60 text-xs mt-1">서울 전역 250m 격자 DB<br>(시설 접근성 유무, 도달 최소시간, 시설수, 연령별 생활인구)</div>
+                            </div>
+                            <div class="bg-[#111111] rounded-lg p-4">
+                                <div class="text-2xl font-black text-[#FF2D6B]" style="font-family: 'Barlow Condensed', sans-serif;">99%</div>
+                                <div class="text-[#FAF6EF]/60 text-xs mt-1">보행일상권 커버리지</div>
+                            </div>
+                            <div class="bg-[#111111] rounded-lg p-4">
+                                <div class="text-2xl font-black text-[#FF2D6B]" style="font-family: 'Barlow Condensed', sans-serif;">233,049</div>
+                                <div class="text-[#FAF6EF]/60 text-xs mt-1">지오코딩 처리 시설</div>
+                            </div>
+                            <div class="bg-[#111111] rounded-lg p-4">
+                                <div class="text-2xl font-black text-[#FF2D6B]" style="font-family: 'Barlow Condensed', sans-serif;">UPIS</div>
+                                <div class="text-[#FAF6EF]/60 text-xs mt-1">서울시 도시계획정보체계 탑재</div>
+                            </div>
+                        </div>
+                        <ul class="text-[#FAF6EF]/70 text-sm space-y-1 pl-4 list-disc">
+                            <li>서울시 긍정 평가 (도시공간본부)</li>
+                            <li>UPIS 서울시 도시계획정보체계 탑재 완료</li>
+                            <li>단순 분석을 넘어 데이터 기반 도시정책 수립 근거 마련</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: 충청남도 농업 -->
+    <div id="modal-chungnam" class="modal-overlay hidden fixed inset-0 bg-black/80 z-[100] overflow-y-auto flex items-start justify-center pt-16 pb-8">
+        <div class="bg-[#1A1A1A] rounded-xl max-w-3xl w-full mx-4 relative">
+            <div class="h-2 bg-[#FF7519] rounded-t-xl"></div>
+            <div class="p-8">
+                <button onclick="closeModal('modal-chungnam')" class="absolute top-6 right-6 text-[#FAF6EF]/60 hover:text-[#FAF6EF] text-2xl font-bold leading-none">×</button>
+                <div class="text-xs text-[#FF7519] font-semibold mb-2">2024.10 – 2025.05 · 2명 참여</div>
+                <h2 class="text-2xl font-bold text-[#FAF6EF] mb-2 pr-8">2024년 충청남도 농업 상세 데이터 구축 사업</h2>
+                <p class="text-[#FAF6EF]/50 text-sm mb-8">공통키와 공간 정합성을 확보하여, 재배 품목·면적 기반의 행정동 단위 DB 구축 및 분석</p>
+                <div class="space-y-6">
+                    <div>
+                        <h3 class="text-[#FF7519] font-semibold text-xs uppercase tracking-wider mb-3">프로젝트 목표</h3>
+                        <ul class="text-[#FAF6EF]/80 text-sm space-y-1 pl-4 list-disc">
+                            <li>재배품목 및 재배면적이 반영된 분석용 DB 생성 (가명결합데이터 약 68만 건)</li>
+                            <li>공간 단위(행정동)가 반영된 분석용 DB 생성</li>
+                            <li>충청남도 실효성 있는 농업 정책 추진을 위한 기초 데이터 마련</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-[#FF7519] font-semibold text-xs uppercase tracking-wider mb-3">담당 역할 및 수행 내용</h3>
+                        <ul class="text-[#FAF6EF]/80 text-sm space-y-2 pl-4 list-disc">
+                            <li><strong class="text-[#FAF6EF]">공간 정합성 로직 설계:</strong> 행정동/법정동 면적 겹침 ≥1%일 때만 속성 승계 → 오결합 최소화</li>
+                            <li><strong class="text-[#FAF6EF]">데이터 정제:</strong> 농지 데이터 등록번호 기준 정규화/리라벨링, 중복 해결(주소·등록번호·면적), 필수 컬럼 생성(실사용 면적)</li>
+                            <li><strong class="text-[#FAF6EF]">지표 개발:</strong> HHI 지수(집중도), LQ 계수(특화도) 개발 - 실사용 재배 면적 기준</li>
+                            <li><strong class="text-[#FAF6EF]">작목 분류:</strong> 집중도·특화도 교차 분석으로 4유형 분류 (전략/편중/분산형특화/일반 작목)</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-[#FF7519] font-semibold text-xs uppercase tracking-wider mb-3">분석 프로세스</h3>
+                        <div class="rounded-lg overflow-hidden border border-[#FF7519]/20 bg-white mb-1">
+                            <img src="images/chungnam_process.png" alt="충남 농업 분석 프로세스" class="w-full h-auto object-contain">
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-[#FF7519] font-semibold text-xs uppercase tracking-wider mb-3">활용 기술</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-2 py-1 bg-[#FF7519]/10 text-[#FF7519] text-xs rounded border border-[#FF7519]/30">Python</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/10 text-[#FF7519] text-xs rounded border border-[#FF7519]/30">pandas</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/10 text-[#FF7519] text-xs rounded border border-[#FF7519]/30">geopandas</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/10 text-[#FF7519] text-xs rounded border border-[#FF7519]/30">matplotlib</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/10 text-[#FF7519] text-xs rounded border border-[#FF7519]/30">seaborn</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/10 text-[#FF7519] text-xs rounded border border-[#FF7519]/30">QGIS</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/10 text-[#FF7519] text-xs rounded border border-[#FF7519]/30">HHI 지수</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/10 text-[#FF7519] text-xs rounded border border-[#FF7519]/30">LQ 계수</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/10 text-[#FF7519] text-xs rounded border border-[#FF7519]/30">공간 JOIN</span>
+                            <span class="px-2 py-1 bg-[#FF7519]/10 text-[#FF7519] text-xs rounded border border-[#FF7519]/30">가명결합데이터 분석</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-[#FF7519] font-semibold text-xs uppercase tracking-wider mb-3">분석 결과 이미지</h3>
+                        <div class="grid grid-cols-2 gap-3 mb-5">
+                            <div class="rounded-lg overflow-hidden border border-[#FF7519]/20 bg-white">
+                                <img src="images/chungnam_ginger_map.png" alt="충남 생강 재배 면적 분석" class="w-full h-52 object-contain">
+                                <p class="text-[#FAF6EF]/50 text-xs p-2 bg-[#111111]">충남 편중작목(생강) 재배 면적 분석</p>
+                            </div>
+                            <div class="rounded-lg overflow-hidden border border-[#FF7519]/20 bg-white">
+                                <img src="images/chungnam_crop_types.png" alt="작목 4유형 분류" class="w-full h-52 object-contain">
+                                <p class="text-[#FAF6EF]/50 text-xs p-2 bg-[#111111]">집중도·특화도 기반 작목 4유형 분류</p>
+                            </div>
+                        </div>
+                        <h3 class="text-[#FF7519] font-semibold text-xs uppercase tracking-wider mb-3">성과</h3>
+                        <div class="grid grid-cols-2 gap-4 mb-4">
+                            <div class="bg-[#111111] rounded-lg p-4">
+                                <div class="text-2xl font-black text-[#FF7519]" style="font-family: 'Barlow Condensed', sans-serif;">674,417</div>
+                                <div class="text-[#FAF6EF]/60 text-xs mt-1">농업 생산 분석 DB 건수</div>
+                            </div>
+                            <div class="bg-[#111111] rounded-lg p-4">
+                                <div class="text-2xl font-black text-[#FF7519]" style="font-family: 'Barlow Condensed', sans-serif;">98%↑</div>
+                                <div class="text-[#FAF6EF]/60 text-xs mt-1">가명결합데이터 보존율</div>
+                            </div>
+                            <div class="bg-[#111111] rounded-lg p-4 col-span-2">
+                                <div class="text-lg font-black text-[#FF7519]" style="font-family: 'Barlow Condensed', sans-serif;">공로 표창 수상</div>
+                                <div class="text-[#FAF6EF]/60 text-xs mt-1">충청남도 데이터 기반 행정 활성화 기여</div>
+                            </div>
+                        </div>
+                        <ul class="text-[#FAF6EF]/70 text-sm space-y-1 pl-4 list-disc">
+                            <li>충남 유망 작목 육성·고소득 작목 전략의 근거 데이터로 활용</li>
+                            <li>단순 통계를 넘어 데이터 기반 농업정책 수립 근거 마련</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- Contact Section -->
     <section id="contact" class="py-32 bg-[#111111]">
@@ -211,18 +527,16 @@
             </p>
 
             <div class="flex flex-col sm:flex-row gap-6 justify-center items-center mb-16">
-                <a href="mailto:jinkc@gmail.com" class="inline-flex items-center px-12 py-4 bg-[#FAF6EF] text-[#111111] rounded-lg font-semibold hover:bg-[#00D8CF] transition shadow-lg">
-                    jinkc@gmail.com
+                <a href="mailto:jinkc373@gmail.com" class="inline-flex items-center px-12 py-4 bg-[#FAF6EF] text-[#111111] rounded-lg font-semibold hover:bg-[#00D8CF] transition shadow-lg">
+                    jinkc373@gmail.com
                 </a>
             </div>
 
-            <div class="text-[#FAF6EF]/60 border-t border-[#FAF6EF]/20 pt-12">
+            <!-- <div class="text-[#FAF6EF]/60 border-t border-[#FAF6EF]/20 pt-12">
                 <div class="flex justify-center gap-8">
                     <a href="#" class="hover:text-[#00D8CF] transition">GitHub</a>
-                    <a href="#" class="hover:text-[#00D8CF] transition">LinkedIn</a>
-                    <a href="#" class="hover:text-[#00D8CF] transition">Blog</a>
                 </div>
-            </div>
+            </div> -->
         </div>
     </section>
 
